@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Trusted Loan Network Ph
 
 Workflow Automation System
@@ -38,3 +39,6 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 ### License
 
 mit
+=======
+# tln_ph
+>>>>>>> 46e00827cfe1f42db9ca070d13d46f5d55740d8c
