@@ -1,10 +1,36 @@
-<<<<<<< HEAD
-### Trusted Loan Network Ph
+### Trusted Loan Network PH
 
-Workflow Automation System
+### Technology Stack
+Frontend Framework: React.js
+- Page Builder: Frappe Builder
+ 
+Backend Framework:Frappe Framework 
+- Language: Python
+ 
+Realtime Cloud database: MariaDB
+- Cache Layer: Redis
+ 
+Prebuilt Open Source solutions:
+- Frappe CRM  
+- Frappe Insights 
+- Frappe Drive 
+- Frappe Builder 
+ 
+Frontend/Backend Communication: 
+- REST API and WebSocket
+ 
+Hosted services:
+- Local: Frappe Bench CLI
+- Cloud: Frappe Cloud
+
+### Github APC-SoCIT project repository URL Link
+https://github.com/APC-SoCIT/APC_2025_2026_T1_MI231_G03-Trusted-Loan-Network
+### Openproject Team Site URL Link
+https://openproject2025.apc.edu.ph/projects/apc-2025-2026-t1-mi231-g03-fourtune-trusted-loan-network/
+### Cloud hosted site URL Link
+https://tln-ph.s.frappe.cloud/app/frappe-crm
 
 ### Installation
-
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
@@ -37,8 +63,3 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 
 
 ### License
-
-mit
-=======
-# tln_ph
->>>>>>> 46e00827cfe1f42db9ca070d13d46f5d55740d8c
